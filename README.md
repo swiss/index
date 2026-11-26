@@ -54,7 +54,7 @@ An overview of the current GitHub organisations maintained by the Swiss Confeder
 * https://github.com/visualize-admin
 * https://github.com/ZEM-Mediamatiker
 
-## GitHub Organizations with Cantonal Ownership or Involvement
+## GitHub Organizations with Cantonal and Municipal Involvement
 * https://github.com/DCC-BS
 * https://github.com/StataBS
 * https://github.com/opendatabs
@@ -64,5 +64,10 @@ An overview of the current GitHub organisations maintained by the Swiss Confeder
 * https://github.com/kanton-bern
 * https://github.com/gisktzh
 * https://github.com/republique-et-canton-de-geneve
+* https://github.com/opendatazurich
+* https://github.com/StatistikStadtZuerich
 
 ## GitHub Organizations Across Decentralized Units of the Swiss Confederation
+* https://github.com/eth-library
+* https://github.com/ethz-asl
+* https://github.com/epfl-dlab
